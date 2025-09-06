@@ -12,6 +12,9 @@ It helps track occupancy, prevents overloading, and provides data to optimize ro
 
 ### Live Counting Example  
 ![Live Counting](images/demo2.png)
+![Live Counting](images/demo3.png)
+
+
 
 ---
 
@@ -29,7 +32,7 @@ It helps track occupancy, prevents overloading, and provides data to optimize ro
 
 ## Usage ▶️
 Clone this repo:
-   ```bash
+   
    git clone https://github.com/Pawankumar1188/Passenger-Counter.git
 
 ## Install requirements
